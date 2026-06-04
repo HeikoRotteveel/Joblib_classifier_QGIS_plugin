@@ -1,0 +1,12 @@
+[general]
+name=Joblib classifier
+qgisMinimumVersion=3.0
+description=Apply a saved Joblib classification model to selected features and colors them based on results (prediction, accuracy or confidence)
+version=1.0
+author=H.B.Rotteveel
+email=H.B.Rotteveel@student.tudelft.nl
+about=Loads a joblib Random Forest model, runs it on the selected features of the active point layer, and applies a color based on either predictions, accuracy or confidence
+repository=
+tracker=
+repository=
+hasProcessingProvider=no
