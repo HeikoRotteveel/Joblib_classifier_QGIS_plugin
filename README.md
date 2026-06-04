@@ -53,6 +53,8 @@ model.fit(training_dataframe, labels)
 ```
 This allows the plugin to automatically populate the required feature columns.
 
+When wanting to use the ICESat-2 water classifier used in the example, this is possible by using the [ICESat-2 automatic water detection](https://github.com/HeikoRotteveel/ICESat-2_automatic_water_detection.git).
+
 ---
 
 ## Usage
